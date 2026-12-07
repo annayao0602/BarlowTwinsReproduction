@@ -1,0 +1,9 @@
+{
+  "pretrained": "runs/simclr/resnet18.pth",
+  "weights": "freeze",
+  "train_percent": 100,
+  "final_acc1": 85.5,
+  "final_acc5": 99.36,
+  "best_acc1": 85.73,
+  "best_acc5": 99.46
+}

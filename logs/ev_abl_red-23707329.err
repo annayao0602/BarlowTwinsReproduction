@@ -1,0 +1,5 @@
+To execute the default application inside the container, run:
+apptainer run --nv $CONTAINERDIR/pytorch-2.9.0.sif
+
+This container is based on NGC 25.10
+https://docs.nvidia.com/deeplearning/frameworks/pytorch-release-notes/rel-25-10.html

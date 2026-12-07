@@ -1,0 +1,22 @@
+linear_eval.py /scratch/zzz2bx/bt_data random --dataset cifar10 --workers 8 --checkpoint-dir runs/sup_scratch_10pct --weights finetune --train-percent 10 --lr-backbone 0.1 --lr-classifier 0.1 --weight-decay 5e-4
+{"epoch": 0, "step": 0, "lr_classifier": 0.1, "lr_backbone": 0.1, "loss": 2.299002170562744, "time": 0}
+{"epoch": 5, "step": 100, "lr_classifier": 0.09938441702975688, "lr_backbone": 0.09938441702975688, "loss": 1.7902060747146606, "time": 3}
+{"epoch": 10, "step": 200, "lr_classifier": 0.09755282581475769, "lr_backbone": 0.09755282581475769, "loss": 1.6425485610961914, "time": 6}
+{"epoch": 15, "step": 300, "lr_classifier": 0.0945503262094184, "lr_backbone": 0.0945503262094184, "loss": 1.6119961738586426, "time": 9}
+{"epoch": 20, "step": 400, "lr_classifier": 0.09045084971874741, "lr_backbone": 0.09045084971874741, "loss": 1.5009832382202148, "time": 12}
+{"epoch": 25, "step": 500, "lr_classifier": 0.0853553390593274, "lr_backbone": 0.0853553390593274, "loss": 1.3317322731018066, "time": 15}
+{"epoch": 30, "step": 600, "lr_classifier": 0.0793892626146237, "lr_backbone": 0.0793892626146237, "loss": 1.2577669620513916, "time": 17}
+{"epoch": 35, "step": 700, "lr_classifier": 0.07269952498697738, "lr_backbone": 0.07269952498697738, "loss": 1.1432794332504272, "time": 20}
+{"epoch": 40, "step": 800, "lr_classifier": 0.06545084971874741, "lr_backbone": 0.06545084971874741, "loss": 0.9485597610473633, "time": 23}
+{"epoch": 45, "step": 900, "lr_classifier": 0.05782172325201159, "lr_backbone": 0.05782172325201159, "loss": 1.0092644691467285, "time": 26}
+{"epoch": 50, "step": 1000, "lr_classifier": 0.05000000000000004, "lr_backbone": 0.05000000000000004, "loss": 0.8913852572441101, "time": 29}
+{"epoch": 55, "step": 1100, "lr_classifier": 0.042178276747988484, "lr_backbone": 0.042178276747988484, "loss": 0.8742886781692505, "time": 32}
+{"epoch": 60, "step": 1200, "lr_classifier": 0.034549150281252675, "lr_backbone": 0.034549150281252675, "loss": 0.7247374057769775, "time": 35}
+{"epoch": 65, "step": 1300, "lr_classifier": 0.027300475013022688, "lr_backbone": 0.027300475013022688, "loss": 0.6352365016937256, "time": 38}
+{"epoch": 70, "step": 1400, "lr_classifier": 0.02061073738537637, "lr_backbone": 0.02061073738537637, "loss": 0.809829592704773, "time": 40}
+{"epoch": 75, "step": 1500, "lr_classifier": 0.014644660940672643, "lr_backbone": 0.014644660940672643, "loss": 0.6446338891983032, "time": 43}
+{"epoch": 80, "step": 1600, "lr_classifier": 0.009549150281252642, "lr_backbone": 0.009549150281252642, "loss": 0.5447322130203247, "time": 46}
+{"epoch": 85, "step": 1700, "lr_classifier": 0.005449673790581615, "lr_backbone": 0.005449673790581615, "loss": 0.39053651690483093, "time": 49}
+{"epoch": 90, "step": 1800, "lr_classifier": 0.0024471741852423253, "lr_backbone": 0.0024471741852423253, "loss": 0.48483750224113464, "time": 52}
+{"epoch": 95, "step": 1900, "lr_classifier": 0.0006155829702431174, "lr_backbone": 0.0006155829702431174, "loss": 0.38970184326171875, "time": 54}
+{"pretrained": "random", "weights": "finetune", "train_percent": 10, "final_acc1": 73.09, "final_acc5": 97.65, "best_acc1": 73.28, "best_acc5": 97.79}

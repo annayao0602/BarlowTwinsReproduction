@@ -1,0 +1,9 @@
+{
+  "pretrained": "random",
+  "weights": "freeze",
+  "train_percent": 100,
+  "final_acc1": 34.17,
+  "final_acc5": 83.55,
+  "best_acc1": 34.2,
+  "best_acc5": 84.17
+}

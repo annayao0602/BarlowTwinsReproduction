@@ -1,0 +1,9 @@
+To execute the default application inside the container, run:
+apptainer run --nv $CONTAINERDIR/pytorch-2.9.0.sif
+
+This container is based on NGC 25.10
+https://docs.nvidia.com/deeplearning/frameworks/pytorch-release-notes/rel-25-10.html
+  File "/home/zzz2bx/barlowtwins-repo/linear_eval.py", line 136
+    torch.save(model.fc.state_dict(), args.checkpoint_dir / "classifier.pth")
+    ^
+IndentationError: expected an indented block after 'if' statement on line 135

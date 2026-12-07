@@ -1,0 +1,9 @@
+{
+  "pretrained": "random",
+  "weights": "finetune",
+  "train_percent": 1,
+  "final_acc1": 34.99,
+  "final_acc5": 86.23,
+  "best_acc1": 35.52,
+  "best_acc5": 86.32
+}

@@ -1,0 +1,9 @@
+{
+  "pretrained": "runs/barlow/resnet18.pth",
+  "weights": "finetune",
+  "train_percent": 10,
+  "final_acc1": 82.42,
+  "final_acc5": 99.02,
+  "best_acc1": 82.42,
+  "best_acc5": 99.04
+}

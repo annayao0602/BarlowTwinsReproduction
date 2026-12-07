@@ -1,0 +1,70 @@
+job 23706387 (test) on udc-an34-13 at Mon Nov 30 23:07:36 EST 2026
+Mon Nov 30 23:07:36 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.71.05              Driver Version: 595.71.05      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:47:00.0 Off |                    0 |
+| N/A   35C    P0             64W /  400W |     116MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A           22864      G   /usr/libexec/Xorg                       106MiB |
++-----------------------------------------------------------------------------------------+
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 25.10 (build 222058774)
+PyTorch Version 2.9.0a0+145a3a7
+Container image Copyright (c) 2025, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+NOTE: Mellanox network driver detected, but NVIDIA peer memory driver not
+      detected.  Multi-node communication performance may be reduced.
+
+bt_pretrain.py /scratch/zzz2bx/bt_data --dataset cifar10 --method barlow --epochs 2 --batch-size 256 --projector 2048-2048-2048 --workers 8 --checkpoint-dir runs/test
+torch 2.9.0a0+145a3a7bda.nv25.10 | torchvision 0.24.0a0+094e7af5
+official repo: /home/zzz2bx/barlowtwins-repo/barlowtwins @ 8e8d284ca0
+GPU0: NVIDIA A100-SXM4-80GB (79 GiB)
+model: barlow | backbone resnet18 | projector 2048-2048-2048 | 20.61M params
+train images 50000 | steps/epoch 195 | effective lr_weights 0.2000
+{"epoch": 0, "step": 0, "lr_weights": 0.0, "lr_biases": 0.0, "loss": 1463.6280517578125, "time": 10}
+{"epoch": 0, "step": 50, "lr_weights": 0.005128205128205128, "lr_biases": 0.00012307692307692307, "loss": 1453.278076171875, "time": 13}
+{"epoch": 0, "step": 100, "lr_weights": 0.010256410256410256, "lr_biases": 0.00024615384615384614, "loss": 1276.00732421875, "time": 15}
+{"epoch": 0, "step": 150, "lr_weights": 0.015384615384615385, "lr_biases": 0.0003692307692307692, "loss": 1227.94091796875, "time": 18}
+{"epoch": 1, "steps_per_epoch": 195, "loss": 1376.7494860526842, "lr_weights": 0.019897435897435898, "epoch_time": 20.6, "time": 20, "on_diag": 1095.6023143279247, "off_diag": 55126.89434094551, "mean_diag_C": 0.2751648893723121, "mean_abs_offdiag_C": 0.09175121631377782, "knn_acc": 37.3, "max_mem_GiB": 1.45}
+{"epoch": 1, "step": 200, "lr_weights": 0.020512820512820513, "lr_biases": 0.0004923076923076923, "loss": 1192.2763671875, "time": 25}
+{"epoch": 1, "step": 250, "lr_weights": 0.02564102564102564, "lr_biases": 0.0006153846153846153, "loss": 1174.7393798828125, "time": 28}
+{"epoch": 1, "step": 300, "lr_weights": 0.03076923076923077, "lr_biases": 0.0007384615384615384, "loss": 1215.352294921875, "time": 31}
+{"epoch": 1, "step": 350, "lr_weights": 0.0358974358974359, "lr_biases": 0.0008615384615384614, "loss": 1103.4521484375, "time": 34}
+{"epoch": 2, "steps_per_epoch": 195, "loss": 1142.497405849359, "lr_weights": 0.0398974358974359, "epoch_time": 11.0, "time": 36, "on_diag": 820.6516479492187, "off_diag": 63107.009174679486, "mean_diag_C": 0.37128501442762524, "mean_abs_offdiag_C": 0.09902541308830946, "knn_acc": 37.42, "max_mem_GiB": 1.45}
+done. total time 0.01 h
+finished at Mon Nov 30 23:08:27 EST 2026

@@ -1,0 +1,4 @@
+linear_eval.py /scratch/zzz2bx/bt_data random --dataset cifar10 --workers 8 --checkpoint-dir runs/sup_scratch_1pct --weights finetune --train-percent 1 --lr-backbone 0.1 --lr-classifier 0.1 --weight-decay 5e-4
+{"epoch": 0, "step": 0, "lr_classifier": 0.1, "lr_backbone": 0.1, "loss": 2.307460308074951, "time": 1}
+{"epoch": 50, "step": 100, "lr_classifier": 0.05000000000000004, "lr_backbone": 0.05000000000000004, "loss": 1.3843449354171753, "time": 44}
+{"pretrained": "random", "weights": "finetune", "train_percent": 1, "final_acc1": 34.99, "final_acc5": 86.23, "best_acc1": 35.52, "best_acc5": 86.32}

@@ -1,0 +1,19 @@
+To execute the default application inside the container, run:
+apptainer run --nv $CONTAINERDIR/pytorch-2.9.0.sif
+
+This container is based on NGC 25.10
+https://docs.nvidia.com/deeplearning/frameworks/pytorch-release-notes/rel-25-10.html
+Traceback (most recent call last):
+  File "/home/zzz2bx/barlowtwins-repo/linear_eval.py", line 147, in <module>
+    main()
+  File "/home/zzz2bx/barlowtwins-repo/linear_eval.py", line 138, in main
+    torch.save(model.state_dict(), args.checkpoint_dir / "model.pth")
+  File "/usr/local/lib/python3.12/dist-packages/torch/serialization.py", line 966, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/serialization.py", line 828, in _open_zipfile_writer
+    return container(name_or_buffer)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/serialization.py", line 792, in __init__
+    torch._C.PyTorchFileWriter(
+RuntimeError: Parent directory runs/sup_scratch does not exist.

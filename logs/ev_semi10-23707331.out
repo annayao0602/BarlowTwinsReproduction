@@ -1,0 +1,84 @@
+job 23707331 (semi10_barlow) on udc-an36-31 at Tue Dec  1 02:21:38 EST 2026
+Tue Dec  1 02:21:38 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.71.05              Driver Version: 595.71.05      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          On  |   00000000:BD:00.0 Off |                    0 |
+| N/A   41C    P0             66W /  400W |     116MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A           22711      G   /usr/libexec/Xorg                       106MiB |
++-----------------------------------------------------------------------------------------+
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 25.10 (build 222058774)
+PyTorch Version 2.9.0a0+145a3a7
+Container image Copyright (c) 2025, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+NOTE: Mellanox network driver detected, but NVIDIA peer memory driver not
+      detected.  Multi-node communication performance may be reduced.
+
+linear_eval.py /scratch/zzz2bx/bt_data runs/barlow/resnet18.pth --dataset cifar10 --workers 8 --checkpoint-dir runs/semi10_barlow --weights finetune --epochs 20 --lr-backbone 0.005 --lr-classifier 0.5 --weight-decay 0 --train-percent 10
+torch 2.9.0a0+145a3a7bda.nv25.10 | torchvision 0.24.0a0+094e7af5
+official repo: /home/zzz2bx/barlowtwins-repo/barlowtwins @ 8e8d284ca0
+GPU0: NVIDIA A100-SXM4-80GB (79 GiB)
+loaded backbone from runs/barlow/resnet18.pth
+labelled train images: 5000 | val images: 10000
+{"epoch": 0, "step": 0, "lr_classifier": 0.5, "lr_backbone": 0.005, "loss": 2.3126847743988037, "time": 1}
+{"epoch": 1, "train_loss": 9.109406578826905, "train_acc1": 51.37999996948242, "val_loss": 439.07799140625, "acc1": 19.07, "acc5": 71.8, "best_acc1": 19.07, "best_acc5": 71.8, "time": 2}
+{"epoch": 2, "train_loss": 3.59981046333313, "train_acc1": 52.95999994506836, "val_loss": 20.316281286621095, "acc1": 49.49, "acc5": 92.68, "best_acc1": 49.49, "best_acc5": 92.68, "time": 3}
+{"epoch": 3, "train_loss": 2.6175607006073, "train_acc1": 53.71999995117187, "val_loss": 4.791746154022217, "acc1": 55.25, "acc5": 90.72, "best_acc1": 55.25, "best_acc5": 92.68, "time": 4}
+{"epoch": 4, "train_loss": 1.5990842685699462, "train_acc1": 59.55999996948242, "val_loss": 5.340548448944092, "acc1": 61.33, "acc5": 93.69, "best_acc1": 61.33, "best_acc5": 93.69, "time": 5}
+{"epoch": 5, "train_loss": 1.158659381198883, "train_acc1": 65.15999996337891, "val_loss": 1.1682712572097778, "acc1": 73.77, "acc5": 97.62, "best_acc1": 73.77, "best_acc5": 97.62, "time": 6}
+{"epoch": 5, "step": 100, "lr_classifier": 0.42677669529663687, "lr_backbone": 0.004267766952966369, "loss": 0.9235316514968872, "time": 7}
+{"epoch": 6, "train_loss": 0.9650852681159973, "train_acc1": 69.97999986572266, "val_loss": 1.1893396823883056, "acc1": 74.92, "acc5": 97.39, "best_acc1": 74.92, "best_acc5": 97.62, "time": 7}
+{"epoch": 7, "train_loss": 0.8485796483993531, "train_acc1": 71.61999998779297, "val_loss": 1.0944601259231568, "acc1": 76.15, "acc5": 97.84, "best_acc1": 76.15, "best_acc5": 97.84, "time": 9}
+{"epoch": 8, "train_loss": 0.7743931984901429, "train_acc1": 74.34, "val_loss": 1.1724100475311279, "acc1": 76.0, "acc5": 98.13, "best_acc1": 76.15, "best_acc5": 98.13, "time": 10}
+{"epoch": 9, "train_loss": 0.7227788493156433, "train_acc1": 76.93999997558593, "val_loss": 0.7879908812522888, "acc1": 80.31, "acc5": 98.7, "best_acc1": 80.31, "best_acc5": 98.7, "time": 11}
+{"epoch": 10, "train_loss": 0.6477066279411315, "train_acc1": 78.18, "val_loss": 0.7957393413543701, "acc1": 80.03, "acc5": 98.79, "best_acc1": 80.31, "best_acc5": 98.79, "time": 12}
+{"epoch": 10, "step": 200, "lr_classifier": 0.25, "lr_backbone": 0.0025, "loss": 0.5938247442245483, "time": 12}
+{"epoch": 11, "train_loss": 0.6114181837081909, "train_acc1": 78.84000002441407, "val_loss": 0.7548409725189209, "acc1": 81.36, "acc5": 98.74, "best_acc1": 81.36, "best_acc5": 98.79, "time": 13}
+{"epoch": 12, "train_loss": 0.6001276743888855, "train_acc1": 80.07999993896485, "val_loss": 0.7006387476921081, "acc1": 81.39, "acc5": 98.85, "best_acc1": 81.39, "best_acc5": 98.85, "time": 14}
+{"epoch": 13, "train_loss": 0.5728148355484008, "train_acc1": 79.75999992675781, "val_loss": 0.7024115631103516, "acc1": 81.1, "acc5": 98.96, "best_acc1": 81.39, "best_acc5": 98.96, "time": 15}
+{"epoch": 14, "train_loss": 0.5493182500839233, "train_acc1": 81.21999985351563, "val_loss": 0.6949386704444885, "acc1": 81.99, "acc5": 98.98, "best_acc1": 81.99, "best_acc5": 98.98, "time": 16}
+{"epoch": 15, "train_loss": 0.5407653437614441, "train_acc1": 81.67999992675782, "val_loss": 0.664135071849823, "acc1": 81.91, "acc5": 98.95, "best_acc1": 81.99, "best_acc5": 98.98, "time": 17}
+{"epoch": 15, "step": 300, "lr_classifier": 0.07322330470336313, "lr_backbone": 0.0007322330470336313, "loss": 0.5177797079086304, "time": 18}
+{"epoch": 16, "train_loss": 0.5582133236885071, "train_acc1": 81.77999986572266, "val_loss": 0.6911610038757324, "acc1": 81.71, "acc5": 98.97, "best_acc1": 81.99, "best_acc5": 98.98, "time": 19}
+{"epoch": 17, "train_loss": 0.5242645060539246, "train_acc1": 81.49999985351562, "val_loss": 0.6604105809211731, "acc1": 82.37, "acc5": 98.96, "best_acc1": 82.37, "best_acc5": 98.98, "time": 20}
+{"epoch": 18, "train_loss": 0.5022215242385865, "train_acc1": 82.41999998779296, "val_loss": 0.6421873394966126, "acc1": 82.39, "acc5": 99.04, "best_acc1": 82.39, "best_acc5": 99.04, "time": 21}
+{"epoch": 19, "train_loss": 0.522062162399292, "train_acc1": 82.1200000366211, "val_loss": 0.6446472558975219, "acc1": 82.41, "acc5": 99.03, "best_acc1": 82.41, "best_acc5": 99.04, "time": 22}
+{"epoch": 20, "train_loss": 0.5111835211753846, "train_acc1": 82.77999986572266, "val_loss": 0.6530981239318847, "acc1": 82.42, "acc5": 99.02, "best_acc1": 82.42, "best_acc5": 99.04, "time": 23}
+{"pretrained": "runs/barlow/resnet18.pth", "weights": "finetune", "train_percent": 10, "final_acc1": 82.42, "final_acc5": 99.02, "best_acc1": 82.42, "best_acc5": 99.04}
+finished at Tue Dec  1 02:22:12 EST 2026

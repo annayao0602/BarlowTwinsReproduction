@@ -1,0 +1,9 @@
+{
+  "pretrained": "runs/barlow_300ep/resnet18.pth",
+  "weights": "freeze",
+  "train_percent": 100,
+  "final_acc1": 80.88,
+  "final_acc5": 99.15,
+  "best_acc1": 81.15,
+  "best_acc5": 99.15
+}
